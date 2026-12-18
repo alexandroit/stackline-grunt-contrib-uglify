@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/grunt-contrib-uglify/)** | **[npm](https://www.npmjs.com/package/@stackline/grunt-contrib-uglify)** | **[Issues](https://github.com/alexandroit/stackline-grunt-contrib-uglify/issues)** | **[Repository](https://github.com/alexandroit/stackline-grunt-contrib-uglify)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
+
+## What's new in 1.0.3
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases reported by `npm audit`.
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 4).
 
 ## Why this package?
 
@@ -22,7 +30,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/grunt-contrib-uglify@1.0.2` |
+| Package | `@stackline/grunt-contrib-uglify@1.0.3` |
 | API target | `grunt-contrib-uglify@5.2.2` |
 | Supported Node.js | `>=12` |
 | License | `MIT` |
